@@ -1,0 +1,5 @@
+{
+  "name": "Memory Palace Generator",
+  "description": "An application that uses AI to transform text into a visual memory palace. It identifies key ideas, assigns symbolic objects, and generates a rich, atmospheric image of the palace to aid memorization.",
+  "requestFramePermissions": []
+}
